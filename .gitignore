@@ -1,0 +1,10 @@
+# Секреты
+.env
+
+# Результаты
+output/
+logs/
+
+# Python
+__pycache__/
+*.pyc
